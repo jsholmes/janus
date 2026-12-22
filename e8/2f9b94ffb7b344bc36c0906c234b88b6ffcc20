@@ -1,0 +1,93 @@
+.github/workflows/ci.yml
+  s_2ed48663c1edae::t_014b0c383beafd 1-16
+.gitignore
+  s_8081e5fb88b1f8::t_01d0559e061b45 1-10
+LICENSE
+  s_8081e5fb88b1f8::t_c8540bfeb296ab 1-21
+Package.swift
+  s_8081e5fb88b1f8::t_e599b9aa00315e 1-35
+README.md
+  s_2ed48663c1edae::t_2b7dcf06d40873 1-62
+Sources/Janus/AppDelegate.swift
+  s_629f2c0f514e5e::t_df58e6837c458b 1-321
+Sources/Janus/JanusIconView.swift
+  s_629f2c0f514e5e::t_60bd4589176efe 1-120
+Sources/Janus/MenuBarController.swift
+  s_629f2c0f514e5e::t_73b95674a67f33 1-255
+Sources/Janus/PickerPanelController.swift
+  s_8a464fb87977b4::t_e758fc0831d3a7 1-292
+Sources/Janus/PickerView.swift
+  s_2ed48663c1edae::t_fb13e7ebb44549 1-650
+Sources/Janus/SettingsView.swift
+  s_629f2c0f514e5e::t_e3f4dc4b81803b 1-617
+Sources/Janus/main.swift
+  s_629f2c0f514e5e::t_77b769d2456921 1-11
+Sources/JanusCore/BrowserDiscovery.swift
+  s_8081e5fb88b1f8::t_32fcf96fa631d9 1-66
+Sources/JanusCore/BrowserLauncher.swift
+  s_8081e5fb88b1f8::t_0eef9834d88893 1-150
+Sources/JanusCore/ChromeProfileDiscovery.swift
+  s_8081e5fb88b1f8::t_c79d6e69299711 1-171
+Sources/JanusCore/Models.swift
+  s_8081e5fb88b1f8::t_64155e7f78bba4 1-286
+Sources/JanusCore/RuleEngine.swift
+  s_8081e5fb88b1f8::t_8330a0b6a47230 1-152
+Sources/JanusCore/SettingsStore.swift
+  s_8081e5fb88b1f8::t_db939a03c5991e 1-87
+Sources/JanusCore/URLCleaner.swift
+  s_8081e5fb88b1f8::t_be6785164c1c6c 1-104
+Tests/JanusCoreTests/BrowserLauncherTests.swift
+  s_2ed48663c1edae::t_21103758eda3a8 1-38
+Tests/JanusCoreTests/ChromeProfileDiscoveryTests.swift
+  s_2ed48663c1edae::t_0d71cd5e7004ea 1-113
+Tests/JanusCoreTests/RuleEngineTests.swift
+  s_2ed48663c1edae::t_c94c65ddc57c43 1-95
+Tests/JanusCoreTests/URLCleanerTests.swift
+  s_2ed48663c1edae::t_863765fffaa373 1-35
+scripts/build-app.sh
+  s_629f2c0f514e5e::t_e51d182b13e557 1-90
+scripts/generate-icon.swift
+  s_629f2c0f514e5e::t_88c75b48c34268 1-162
+scripts/install.sh
+  s_629f2c0f514e5e::t_fe8805aeef684e 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e82f9b94ffb7b344bc36c0906c234b88b6ffcc20",
+  "prompts": {},
+  "sessions": {
+    "s_2ed48663c1edae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c26432f7-b546-4f75-9de6-a9c12a88deb9",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "jsholmes <john@hudson-trading.com>"
+    },
+    "s_629f2c0f514e5e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "844eee1a-b9ea-4b8c-abb0-081745ce6bc5",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "jsholmes <john@hudson-trading.com>"
+    },
+    "s_8081e5fb88b1f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c95296d-d356-4296-9c62-7c20911d897d",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "jsholmes <john@hudson-trading.com>"
+    },
+    "s_8a464fb87977b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "08db00c1-7982-4b7d-afc1-51eb88997c77",
+        "model": "unknown"
+      },
+      "human_author": "jsholmes <john@hudson-trading.com>"
+    }
+  }
+}
