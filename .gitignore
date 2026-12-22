@@ -1,0 +1,10 @@
+.DS_Store
+/.build
+/dist
+/.swiftpm
+/Package.resolved
+*.xcodeproj
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
